@@ -42,7 +42,7 @@ function App() {
           <button className='btn-red' onClick={decrement}>Remove One Number</button>
           <button className='btn' onClick={original}>Original Number</button>
           <button className='btn-green' onClick={increment}>ADD One Number</button>
-          <img src='/vite.svg' />
+          <img src={viteLogo} />
         </div>
       </div>
     </>
